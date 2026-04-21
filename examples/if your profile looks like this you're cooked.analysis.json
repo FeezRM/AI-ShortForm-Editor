@@ -1,0 +1,98 @@
+{
+  "video": "if your profile looks like this you're cooked.mp4",
+  "duration_s": 26.43,
+  "dimensions": "1080x1920",
+  "fps": 30.0,
+  "orientation": "vertical",
+  "scene_count": 11,
+  "scenes": [
+    {
+      "scene_idx": 0,
+      "start_s": 0.0,
+      "end_s": 2.9,
+      "duration_s": 2.9
+    },
+    {
+      "scene_idx": 1,
+      "start_s": 2.9,
+      "end_s": 7.867,
+      "duration_s": 4.967
+    },
+    {
+      "scene_idx": 2,
+      "start_s": 7.867,
+      "end_s": 9.2,
+      "duration_s": 1.333
+    },
+    {
+      "scene_idx": 3,
+      "start_s": 9.2,
+      "end_s": 10.6,
+      "duration_s": 1.4
+    },
+    {
+      "scene_idx": 4,
+      "start_s": 10.6,
+      "end_s": 11.733,
+      "duration_s": 1.133
+    },
+    {
+      "scene_idx": 5,
+      "start_s": 11.733,
+      "end_s": 13.733,
+      "duration_s": 2.0
+    },
+    {
+      "scene_idx": 6,
+      "start_s": 13.733,
+      "end_s": 15.833,
+      "duration_s": 2.1
+    },
+    {
+      "scene_idx": 7,
+      "start_s": 15.833,
+      "end_s": 17.433,
+      "duration_s": 1.6
+    },
+    {
+      "scene_idx": 8,
+      "start_s": 17.433,
+      "end_s": 22.367,
+      "duration_s": 4.933
+    },
+    {
+      "scene_idx": 9,
+      "start_s": 22.367,
+      "end_s": 24.367,
+      "duration_s": 2.0
+    },
+    {
+      "scene_idx": 10,
+      "start_s": 24.367,
+      "end_s": 26.4,
+      "duration_s": 2.033
+    }
+  ],
+  "avg_scene_duration_s": 2.4,
+  "median_scene_duration_s": 2.0,
+  "pacing_open_mid_close_s": [
+    3.067,
+    1.511,
+    2.533
+  ],
+  "silence_count": 0,
+  "silences": [],
+  "audio": {
+    "tempo_bpm": 123.0,
+    "beat_count": 55,
+    "mean_rms": 0.2154,
+    "max_rms": 0.4651,
+    "rms_thirds_open_mid_close": [
+      0.2383,
+      0.2104,
+      0.1974
+    ],
+    "likely_talking_head": false,
+    "speech_energy_ratio": 0.1
+  }
+}

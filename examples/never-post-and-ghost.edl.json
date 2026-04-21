@@ -1,0 +1,140 @@
+{
+  "video": "never post and ghost.mp4",
+  "music_track": null,
+  "clips": [
+    {
+      "clip_idx": 0,
+      "source_video": "never post and ghost.mp4",
+      "in_s": 0.0,
+      "out_s": 5.867,
+      "caption_text": "STOP posting and ghosting your content",
+      "caption_emphasis": [
+        "STOP",
+        "ghosting"
+      ],
+      "broll_overlay": null,
+      "confidence": 0.97,
+      "cut_reason": "Natural scene cut at 5.867s \u2014 strong hook hold, matches style guide >=4s opener"
+    },
+    {
+      "clip_idx": 1,
+      "source_video": "never post and ghost.mp4",
+      "in_s": 5.867,
+      "out_s": 9.067,
+      "caption_text": "you're leaving engagement on the table",
+      "caption_emphasis": [
+        "leaving",
+        "engagement"
+      ],
+      "broll_overlay": null,
+      "confidence": 0.95,
+      "cut_reason": "Clean scene cut, 3.2s mid-section pace"
+    },
+    {
+      "clip_idx": 2,
+      "source_video": "never post and ghost.mp4",
+      "in_s": 9.067,
+      "out_s": 10.267,
+      "caption_text": "every single time",
+      "caption_emphasis": [
+        "every"
+      ],
+      "broll_overlay": null,
+      "confidence": 0.92,
+      "cut_reason": "1.2s emphasis beat \u2014 punchy delivery"
+    },
+    {
+      "clip_idx": 3,
+      "source_video": "never post and ghost.mp4",
+      "in_s": 10.267,
+      "out_s": 18.1,
+      "caption_text": "the algorithm rewards accounts that reply in the first 30 minutes \u2014 that window is when the platform decides how far to push your video",
+      "caption_emphasis": [
+        "algorithm",
+        "30 minutes",
+        "platform"
+      ],
+      "broll_overlay": null,
+      "confidence": 0.88,
+      "cut_reason": "Long 7.8s scene \u2014 single continuous take delivering core value, held intentionally"
+    },
+    {
+      "clip_idx": 4,
+      "source_video": "never post and ghost.mp4",
+      "in_s": 18.1,
+      "out_s": 19.067,
+      "caption_text": "so stay on",
+      "caption_emphasis": [
+        "stay"
+      ],
+      "broll_overlay": null,
+      "confidence": 0.81,
+      "cut_reason": "0.97s \u2014 FLAGGED: very short, possible jump cut mid-sentence, needs review"
+    },
+    {
+      "clip_idx": 5,
+      "source_video": "never post and ghost.mp4",
+      "in_s": 19.067,
+      "out_s": 20.8,
+      "caption_text": "reply to every comment you get",
+      "caption_emphasis": [
+        "every",
+        "comment"
+      ],
+      "broll_overlay": null,
+      "confidence": 0.94,
+      "cut_reason": "1.7s clean cut"
+    },
+    {
+      "clip_idx": 6,
+      "source_video": "never post and ghost.mp4",
+      "in_s": 20.8,
+      "out_s": 21.6,
+      "caption_text": "even a simple",
+      "caption_emphasis": [],
+      "broll_overlay": null,
+      "confidence": 0.86,
+      "cut_reason": "0.8s setup for next clip"
+    },
+    {
+      "clip_idx": 7,
+      "source_video": "never post and ghost.mp4",
+      "in_s": 21.6,
+      "out_s": 23.9,
+      "caption_text": "\"thanks for watching\" counts",
+      "caption_emphasis": [
+        "thanks for watching"
+      ],
+      "broll_overlay": null,
+      "confidence": 0.95,
+      "cut_reason": "2.3s clean mid-section cut"
+    },
+    {
+      "clip_idx": 8,
+      "source_video": "never post and ghost.mp4",
+      "in_s": 23.9,
+      "out_s": 28.267,
+      "caption_text": "do this for every post for the next 30 days and watch what happens to your reach",
+      "caption_emphasis": [
+        "30 days",
+        "reach"
+      ],
+      "broll_overlay": null,
+      "confidence": 0.96,
+      "cut_reason": "4.4s closing CTA, held longer to land"
+    },
+    {
+      "clip_idx": 9,
+      "source_video": "never post and ghost.mp4",
+      "in_s": 28.267,
+      "out_s": 30.7,
+      "caption_text": "follow for more",
+      "caption_emphasis": [
+        "follow"
+      ],
+      "broll_overlay": null,
+      "confidence": 0.97,
+      "cut_reason": "2.4s outro \u2014 clean exit"
+    }
+  ]
+}

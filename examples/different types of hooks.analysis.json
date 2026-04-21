@@ -1,0 +1,56 @@
+{
+  "video": "different types of hooks.mp4",
+  "duration_s": 31.64,
+  "dimensions": "1080x1920",
+  "fps": 30.0,
+  "orientation": "vertical",
+  "scene_count": 4,
+  "scenes": [
+    {
+      "scene_idx": 0,
+      "start_s": 0.0,
+      "end_s": 11.0,
+      "duration_s": 11.0
+    },
+    {
+      "scene_idx": 1,
+      "start_s": 11.0,
+      "end_s": 28.933,
+      "duration_s": 17.933
+    },
+    {
+      "scene_idx": 2,
+      "start_s": 28.933,
+      "end_s": 29.9,
+      "duration_s": 0.967
+    },
+    {
+      "scene_idx": 3,
+      "start_s": 29.9,
+      "end_s": 31.6,
+      "duration_s": 1.7
+    }
+  ],
+  "avg_scene_duration_s": 7.9,
+  "median_scene_duration_s": 6.35,
+  "pacing_open_mid_close_s": [
+    11.0,
+    17.933,
+    1.334
+  ],
+  "silence_count": 0,
+  "silences": [],
+  "audio": {
+    "tempo_bpm": 99.4,
+    "beat_count": 53,
+    "mean_rms": 0.1358,
+    "max_rms": 0.2891,
+    "rms_thirds_open_mid_close": [
+      0.1318,
+      0.1293,
+      0.1463
+    ],
+    "likely_talking_head": false,
+    "speech_energy_ratio": 0.152
+  }
+}

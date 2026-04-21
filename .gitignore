@@ -1,0 +1,66 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Node / JS
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Editor / local tooling
+.vscode/
+.idea/
+.claude/
+.agents/
+
+# Env / secrets
+.env
+.env.*
+*.pem
+*.key
+*.p12
+
+# Logs / temp
+*.log
+tmp/
+temp/
+
+# Media sources and outputs (large / private)
+input/
+output/
+BROLL/
+MUSIC/
+
+# Keep example analysis artifacts, but ignore raw media in examples
+examples/*.mp4
+examples/*.mov
+examples/*.mkv
+examples/*.avi
+examples/*.wav
+examples/*.mp3
+
+# Generated compositions/renders
+**/hyperframes-composition/output/
+**/hyperframes-composition/.cache/
+**/*_edited.mp4
+**/*_final.mp4
+
+# Optional large binary assets (uncomment if needed)
+# fonts/

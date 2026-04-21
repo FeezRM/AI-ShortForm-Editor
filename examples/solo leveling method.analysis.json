@@ -1,0 +1,122 @@
+{
+  "video": "solo leveling method.mp4",
+  "duration_s": 49.32,
+  "dimensions": "1080x1920",
+  "fps": 30.0,
+  "orientation": "vertical",
+  "scene_count": 15,
+  "scenes": [
+    {
+      "scene_idx": 0,
+      "start_s": 0.0,
+      "end_s": 7.067,
+      "duration_s": 7.067
+    },
+    {
+      "scene_idx": 1,
+      "start_s": 7.067,
+      "end_s": 10.067,
+      "duration_s": 3.0
+    },
+    {
+      "scene_idx": 2,
+      "start_s": 10.067,
+      "end_s": 12.4,
+      "duration_s": 2.333
+    },
+    {
+      "scene_idx": 3,
+      "start_s": 12.4,
+      "end_s": 13.767,
+      "duration_s": 1.367
+    },
+    {
+      "scene_idx": 4,
+      "start_s": 13.767,
+      "end_s": 15.433,
+      "duration_s": 1.667
+    },
+    {
+      "scene_idx": 5,
+      "start_s": 15.433,
+      "end_s": 16.8,
+      "duration_s": 1.367
+    },
+    {
+      "scene_idx": 6,
+      "start_s": 16.8,
+      "end_s": 24.867,
+      "duration_s": 8.067
+    },
+    {
+      "scene_idx": 7,
+      "start_s": 24.867,
+      "end_s": 28.467,
+      "duration_s": 3.6
+    },
+    {
+      "scene_idx": 8,
+      "start_s": 28.467,
+      "end_s": 30.767,
+      "duration_s": 2.3
+    },
+    {
+      "scene_idx": 9,
+      "start_s": 30.767,
+      "end_s": 32.2,
+      "duration_s": 1.433
+    },
+    {
+      "scene_idx": 10,
+      "start_s": 32.2,
+      "end_s": 38.767,
+      "duration_s": 6.567
+    },
+    {
+      "scene_idx": 11,
+      "start_s": 38.767,
+      "end_s": 41.033,
+      "duration_s": 2.267
+    },
+    {
+      "scene_idx": 12,
+      "start_s": 41.033,
+      "end_s": 42.633,
+      "duration_s": 1.6
+    },
+    {
+      "scene_idx": 13,
+      "start_s": 42.633,
+      "end_s": 45.867,
+      "duration_s": 3.233
+    },
+    {
+      "scene_idx": 14,
+      "start_s": 45.867,
+      "end_s": 49.3,
+      "duration_s": 3.433
+    }
+  ],
+  "avg_scene_duration_s": 3.287,
+  "median_scene_duration_s": 2.333,
+  "pacing_open_mid_close_s": [
+    3.087,
+    3.353,
+    3.42
+  ],
+  "silence_count": 0,
+  "silences": [],
+  "audio": {
+    "tempo_bpm": 117.5,
+    "beat_count": 98,
+    "mean_rms": 0.2225,
+    "max_rms": 0.4517,
+    "rms_thirds_open_mid_close": [
+      0.2309,
+      0.2241,
+      0.2125
+    ],
+    "likely_talking_head": false,
+    "speech_energy_ratio": 0.091
+  }
+}
