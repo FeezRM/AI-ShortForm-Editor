@@ -78,7 +78,15 @@ npx hyperframes doctor
 - `viral-shortform-editor/templates/composition.html.j2`: composition template
 - `viral-shortform-editor/references/style-guide.md`: editing and caption style reference
 
-## End-to-end workflow
+## How To Use The Workflow (Recommended)
+
+All you need to do is prompt claude telling it to edit your video.
+
+Claude will use the hyperframes skill and produce a FIRE vid for you.
+
+Or if you really want, you can use the workflow manually.
+
+## End-to-end workflow (Manual Use)
 
 Assume your source video is at `input/video.mp4`.
 
