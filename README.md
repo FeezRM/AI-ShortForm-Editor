@@ -80,9 +80,19 @@ npx hyperframes doctor
 
 ## How To Use The Workflow (Recommended)
 
-All you need to do is prompt claude telling it to edit your video.
+Prompt Claude to edit your video.
+
+You can tell it to add cool motion graphics and effects in certain spots.
 
 Claude will use the hyperframes skill and produce a FIRE vid for you.
+
+Here's an example prompt:
+
+```bash
+Edit the video in @input/video.mp4 using the hyperframes skill and the viral short form editor skill
+```
+
+This assumes your source video is at `input/video.mp4`.
 
 Or if you really want, you can use the workflow manually.
 
