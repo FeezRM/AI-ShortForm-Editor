@@ -102,7 +102,7 @@ Assume your source video is at `input/video.mp4`.
 
 1. Transcribe:
 
-```bash
+```
 python viral-shortform-editor/scripts/transcribe.py input/video.mp4
 ```
 
